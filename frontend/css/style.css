@@ -1,0 +1,65 @@
+body{
+
+    background:#f8fafc;
+
+    overflow-x:hidden;
+
+    font-family:
+    "Segoe UI",
+    sans-serif;
+
+}
+
+.sidebar{
+
+    position:fixed;
+
+    width:250px;
+
+    height:100vh;
+
+    background:white;
+
+    border-right:1px solid #e5e7eb;
+
+}
+
+.sidebar .nav-link{
+
+    color:#374151;
+
+    margin-bottom:8px;
+
+    border-radius:8px;
+
+}
+
+.sidebar .nav-link:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.main-content{
+
+    margin-left:250px;
+
+    padding:25px;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:12px;
+
+}
+
+.table{
+
+    background:white;
+
+}

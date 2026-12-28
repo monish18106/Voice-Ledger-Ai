@@ -6,7 +6,7 @@ VoiceLedger AI is a full-stack ERP application that converts spoken business con
 
 ---
 
-## How It Works
+## How It Works & workflow
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
